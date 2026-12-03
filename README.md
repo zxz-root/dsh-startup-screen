@@ -1,5 +1,9 @@
 # dsh-startup-screen
 
+> 本仓库是 [6shenhonghong9/dsh-startup-screen](https://github.com/6shenhonghong9/dsh-startup-screen) 的衍生版本（fork）。
+> 原项目及其版权归原作者 **沈宏宏** 所有，依 MIT 许可证授权；本仓库的改动（启动画面自定义底图）由 zxz-1 贡献，同样以 MIT 发布。
+> 上游仓库仍是功能与问题反馈的主入口。
+
 DeepSeek Harness 的启动界面与启动动画插件。
 
 黑幕 DeepSeek 标识 → 过曝洗白 → 暖白「技术档案」底板 → 五步交互式访问授权 →

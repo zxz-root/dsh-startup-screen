@@ -59,5 +59,11 @@
       "platform": "web"
     }
   },
-  "author": "沈宏宏"
+  "author": "沈宏宏",
+  "contributors": [
+    {
+      "name": "zxz-1",
+      "email": "1301894674@qq.com"
+    }
+  ]
 }
